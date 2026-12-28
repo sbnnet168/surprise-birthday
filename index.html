@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>یک پیام محرمانه برای تو</title>
+    <meta
+      name="claude:search"
+      content="A Persian birthday surprise page for a close friend. It starts as a fake serious warning with a button that runs away, then shows a cake whose candles you tap out, then fireworks and a letter. Night-blue interactive greeting card."
+    />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <canvas
+      id="c"
+      class="fixed inset-0 w-full h-full pointer-events-none"
+    ></canvas>
+    <main class="relative h-full flex overflow-y-auto p-6 text-center">
+      <section
+        id="s1"
+        class="scene m-auto w-full max-w-sm bg-[#fff7e8] text-[#171447] rounded-3xl p-7"
+      >
+        <div class="text-6xl">🚨</div>
+        <h1 class="t text-3xl mt-2">هشدار خیلی جدی</h1>
+        <p class="mt-3 leading-8">
+          طبق بررسی‌ها، امسال یک سال بزرگ‌تر شده‌ای. آیا این اتهام را قبول داری؟
+        </p>
+        <div class="mt-6 flex justify-center gap-3">
+          <button
+            id="yes"
+            class="bg-[#ff4f79] text-white font-bold rounded-full px-6 py-3"
+          >
+            بله، قبول دارم
+          </button>
+          <button
+            id="no"
+            class="border-2 border-[#171447] rounded-full px-6 py-3 transition-transform duration-200"
+          >
+            نخیر!
+          </button>
+        </div>
+        <p id="tease" class="mt-4 h-7 text-sm" aria-live="polite"></p>
+      </section>
+
+      <section id="s2" class="hidden scene m-auto">
+        <h2 class="t text-3xl">آرزو کن و شمع‌ها را خاموش کن</h2>
+        <p class="opacity-70 mt-1">روی هر شعله بزن</p>
+        <div id="candles" class="flex justify-center gap-10 mt-12"></div>
+        <div
+          class="mx-auto w-52 h-12 bg-[#ff4f79] rounded-t-3xl border-b-8 border-dotted border-[#fff7e8]"
+        ></div>
+        <div class="mx-auto w-64 h-20 bg-[#7b5cff] rounded-b-2xl"></div>
+      </section>
+
+      <section id="s3" class="hidden scene m-auto max-w-md">
+        <h2 class="t text-5xl sm:text-7xl text-[#ffc93c]">
+          تولدت مبارک<br /><span id="name"></span>
+        </h2>
+        <p
+          id="letter"
+          class="mt-6 text-lg leading-9 min-h-[11rem] whitespace-pre-line"
+        ></p>
+        <button
+          id="more"
+          class="mt-4 bg-[#ff4f79] font-bold rounded-full px-6 py-3"
+        >
+          یک آتش‌بازی دیگر
+        </button>
+        <button
+          id="replay"
+          class="mt-4 border-2 border-[#fff7e8] font-bold rounded-full px-6 py-3"
+        >
+          پخش دوبارهٔ آهنگ 🎵
+        </button>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
